@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kantipoodi Devi Vara Prasad - AI & ML Engineer and Full-Stack Developer Portfolio">
+    <title>Kantipoodi Devi Vara Prasad | Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <div class="loader-text">Loading...</div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Background Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">KDV<span>Prasad</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content reveal-left">
+                <h2 class="greeting">Hello, I'm</h2>
+                <h1 class="name">Kantipoodi Devi<br><span class="gradient-text">Vara Prasad</span></h1>
+                <div class="typing-container">
+                    <span class="typing-text"></span><span class="cursor-blink">|</span>
+                </div>
+                <p class="hero-desc">AI & ML undergraduate with a passion for building scalable web applications and intelligent systems.</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+                <div class="social-icons mt-4">
+                    <a href="https://github.com/devichowdary29" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/kantipoodi-devi-vara-prasad-061a76326/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:devichowdary987@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-image reveal-right">
+                <div class="image-wrapper glass-panel">
+                    <img src="img.jpg" alt="Kantipoodi Devi Vara Prasad">
+                    <div class="floating-badge badge-1"><i class="fas fa-brain"></i> AI / ML</div>
+                    <div class="floating-badge badge-2"><i class="fas fa-code"></i> Full-Stack</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="section-title reveal-up">
+                <h2>About <span class="gradient-text">Me</span></h2>
+                <p>Get to know me better</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text glass-panel reveal-left">
+                    <h3>Professional Summary</h3>
+                    <p>I am an AI & ML undergraduate with hands-on experience in <strong>computer vision</strong>, <strong>deep learning</strong>, <strong>generative AI</strong>, and <strong>full-stack web development</strong>.</p>
+                    <p>Proficient in Python, TensorFlow, YOLO, LangChain, and React. I have a demonstrated ability to build and deploy real-time AI solutions and scalable web applications. I am actively seeking to apply my technical skills and problem-solving abilities in impactful, production-grade projects.</p>
+                    
+                    <div class="stats-container">
+                        <div class="stat-item">
+                            <h4 class="counter" data-target="10">0</h4>
+                            <p>Projects</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4 class="counter" data-target="4">0</h4>
+                            <p>Domains mastered</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4 class="counter" data-target="3">0</h4>
+                            <p>Hackathon wins/organized</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Added download attribute or link to actual PDF if available, placeholder for now -->
+                    <a href="#" class="btn btn-primary mt-4" onclick="alert('Resume download functionality can be connected to your PDF file.')"><i class="fas fa-download"></i> Download Resume</a>
+                </div>
+                
+                <div class="achievements-certs reveal-right">
+                    <div class="glass-panel mb-4">
+                        <h3><i class="fas fa-trophy gradient-text"></i> Achievements</h3>
+                        <ul class="custom-list">
+                            <li>Secured <strong>3rd place</strong> in the Department Hackathon at Vignan's Foundation for Science, Technology & Research.</li>
+                            <li>Successfully <strong>organized and conducted</strong> an inter-college hackathon with <strong>100+ participating teams</strong>.</li>
+                        </ul>
+                    </div>
+                    <div class="glass-panel">
+                        <h3><i class="fas fa-certificate gradient-text"></i> Certifications</h3>
+                        <div class="cert-item">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <h4>Applied Data Science Lab</h4>
+                                <span>WorldQuant University</span>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <h4>Cambridge Preliminary English Test (B1)</h4>
+                                <span>Cambridge University</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section-padding">
+        <div class="container">
+            <div class="section-title reveal-up">
+                <h2>Technical <span class="gradient-text">Skills</span></h2>
+                <p>Technologies I work with</p>
+            </div>
+            
+            <div class="skills-container">
+                <div class="skill-category glass-panel reveal-up" style="transition-delay: 0.1s;">
+                    <div class="category-header">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Programming & Web</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-panel reveal-up" style="transition-delay: 0.2s;">
+                    <div class="category-header">
+                        <i class="fas fa-brain"></i>
+                        <h3>Machine & Deep Learning</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Supervised Learning</span>
+                        <span class="skill-tag">Unsupervised Learning</span>
+                        <span class="skill-tag">Transfer Learning</span>
+                        <span class="skill-tag">Neural Networks</span>
+                        <span class="skill-tag">Computer Vision</span>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-panel reveal-up" style="transition-delay: 0.3s;">
+                    <div class="category-header">
+                        <i class="fas fa-robot"></i>
+                        <h3>Generative AI & Libraries</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">LangChain</span>
+                        <span class="skill-tag">LangGraph</span>
+                        <span class="skill-tag">RAG</span>
+                        <span class="skill-tag">AI Agents</span>
+                        <span class="skill-tag">NumPy</span>
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">Scikit-learn</span>
+                        <span class="skill-tag">OpenCV</span>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-panel reveal-up" style="transition-delay: 0.4s;">
+                    <div class="category-header">
+                        <i class="fas fa-tools"></i>
+                        <h3>Tools & Databases</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">Supabase</span>
+                        <span class="skill-tag">Git & GitHub</span>
+                        <span class="skill-tag">Jupyter</span>
+                        <span class="skill-tag">Colab</span>
+                        <span class="skill-tag">Vercel</span>
+                        <span class="skill-tag">Linux</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education section-padding">
+        <div class="container">
+            <div class="section-title reveal-up">
+                <h2>My <span class="gradient-text">Education</span></h2>
+                <p>Academic Journey</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="timeline-date">Jul 2023 - Aug 2027 (Expected)</div>
+                        <h3>B.Tech in Artificial Intelligence and Machine Learning</h3>
+                        <h4>Vignan's Foundation for Science, Technology & Research, Guntur</h4>
+                        <p>CGPA: <span class="highlight">7.88</span></p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item reveal-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="timeline-date">Aug 2021 - Mar 2023</div>
+                        <h3>Intermediate (MPC)</h3>
+                        <h4>SR Junior College, Warangal</h4>
+                        <p>CGPA: <span class="highlight">9.53</span></p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="timeline-date">Aug 2021</div>
+                        <h3>Secondary School (SSC)</h3>
+                        <h4>SR Prime School, Warangal</h4>
+                        <p>Score: <span class="highlight">92%</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section-padding">
+        <div class="container">
+            <div class="section-title reveal-up">
+                <h2>Featured <span class="gradient-text">Projects</span></h2>
+                <p>My recent work</p>
+            </div>
+            
+            <div class="project-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass-panel reveal-up" style="transition-delay: 0.1s;">
+                    <div class="project-img-wrapper">
+                        <div class="project-overlay">
+                            <a href="https://github.com/devichowdary29/Student-concentration" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                        <div class="project-placeholder"><i class="fas fa-users-viewfinder"></i></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span>Jan 2026</span>
+                            <span>Deep Learning</span>
+                        </div>
+                        <h3>Intelligent Classroom Monitoring System</h3>
+                        <p>Real-time student attentiveness detection using CNN, VGG16, ResNet, MobileNet, and YOLOv8. Achieved 91% accuracy in classifying engagement states.</p>
+                        <div class="project-tech">
+                            <span>YOLOv8</span>
+                            <span>CNN</span>
+                            <span>Computer Vision</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-panel reveal-up" style="transition-delay: 0.2s;">
+                    <div class="project-img-wrapper">
+                        <div class="project-overlay">
+                            <a href="https://student-health-analysis.streamlit.app/" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                        <div class="project-placeholder"><i class="fas fa-heartbeat"></i></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span>Mar 2026</span>
+                            <span>Generative AI</span>
+                        </div>
+                        <h3>AI-Powered Student Health Analytics</h3>
+                        <p>Platform with real-time health monitoring, mental health risk prediction, and interactive dashboards. Integrated LangChain, Groq AI, and a chatbot.</p>
+                        <div class="project-tech">
+                            <span>LangChain</span>
+                            <span>Streamlit</span>
+                            <span>LLM APIs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-panel reveal-up" style="transition-delay: 0.3s;">
+                    <div class="project-img-wrapper">
+                        <div class="project-overlay">
+                            <a href="https://santhoshimata-electronics.vercel.app/" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                        <div class="project-placeholder"><i class="fas fa-laptop"></i></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span>Sep 2025</span>
+                            <span>Web Application</span>
+                        </div>
+                        <h3>Full-Stack Electronics E-Commerce</h3>
+                        <p>Responsive electronics e-commerce platform with an intuitive product browsing interface. Deployed on Vercel with continuous delivery pipelines.</p>
+                        <div class="project-tech">
+                            <span>React.js</span>
+                            <span>Supabase</span>
+                            <span>Vercel</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card glass-panel reveal-up" style="transition-delay: 0.4s;">
+                    <div class="project-img-wrapper">
+                        <div class="project-overlay">
+                            <a href="https://github.com/devichowdary29/license-plate-recognition" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                        <div class="project-placeholder"><i class="fas fa-car"></i></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span>Apr 2025</span>
+                            <span>Computer Vision</span>
+                        </div>
+                        <h3>Vehicle License Plate Recognition</h3>
+                        <p>Automated license plate detection pipeline using YOLO-based object detection and OpenCV. Integrated OCR techniques to extract alphanumeric characters.</p>
+                        <div class="project-tech">
+                            <span>YOLO</span>
+                            <span>OpenCV</span>
+                            <span>OCR</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="section-title reveal-up">
+                <h2>Get In <span class="gradient-text">Touch</span></h2>
+                <p>Let's work together</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info glass-panel reveal-left">
+                    <h3>Contact Information</h3>
+                    <p>Feel free to reach out to me for any opportunities or collaborations.</p>
+                    
+                    <div class="info-item">
+                        <div class="icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Peddapalli, Telangana, India</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:devichowdary987@gmail.com">devichowdary987@gmail.com</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="icon"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p><a href="tel:+919346339784">+91 9346339784</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links mt-4">
+                        <a href="https://github.com/devichowdary29" target="_blank" class="social-btn"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/kantipoodi-devi-vara-prasad-061a76326/" target="_blank" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form glass-panel reveal-right">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                            <span class="focus-border"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                            <span class="focus-border"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" placeholder="Subject" required>
+                            <span class="focus-border"></span>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                            <span class="focus-border"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-logo">KDV<span>Prasad</span></div>
+            <p>&copy; 2026 Kantipoodi Devi Vara Prasad. All Rights Reserved.</p>
+            <div class="footer-languages">
+                <span>Languages: English &bull; Telugu &bull; Hindi</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <a href="#home" class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></a>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
